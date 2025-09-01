@@ -1,0 +1,123 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+    color: #ffffff;
+}
+
+/* Header */
+header {
+    background: #ff6f00;
+    color: white;
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+/* Navigation Bar */
+nav {
+    background-color:#333;;
+    padding: 10px 0;
+    position: fixed;
+    top: 100px; /* Avoid overlap with header */
+    width: 100%;
+    z-index: 1000;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.708);   
+
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 8px 15px;
+    transition: background 0.3s;
+}
+
+nav ul li a:hover {
+    background-color: #ff5722;
+    border-radius: 5px;
+}
+
+
+/* Containers */
+.container {
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.708);   
+    margin-top: 10px;
+}
+
+/* Section Titles */
+h2 {
+    background: #e15402;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+/* About Section */
+.about-section {
+    background-color: #ffffff;
+    padding: 180px 0 50px;
+    text-align: center;
+}
+
+.about-section .container {
+    width: 80%;
+    margin: auto;
+    background: #f97f0c;
+    padding: 30px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.708);
+    border-radius: 15px;
+}
+
+.about-section h2 {
+    color: #401600;
+    margin-bottom: 20px;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.about-section p {
+    color: #ffffff;
+    max-width: 800px;
+    margin: 0 auto 20px;
+    line-height: 1.6;
+    font-size: 18px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #ff6f00;
+    color: white;
+    margin-top: 20px;
+    font-size: 14px;
+    font-weight: bold;
+    border-top: 3px solid #e65100;
+}

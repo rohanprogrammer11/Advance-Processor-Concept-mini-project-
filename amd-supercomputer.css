@@ -1,0 +1,140 @@
+/* General Styling */
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background-color: #ffffff; /* Darker theme for high-tech look */
+    color: #ffffff;
+    padding-top: 130px;
+    text-align: center;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, #991f00, #ff4500);
+    color: white;
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+/* Navigation Bar */
+nav {
+    background-color: #333;
+    padding: 10px 0;
+    position: fixed;
+    top: 100px; /* Avoid overlap with header */
+    width: 100%;
+    z-index: 1000;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(255, 69, 0, 0.5);
+
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 8px 15px;
+    transition: background 0.3s;
+}
+
+nav ul li a:hover {
+    background-color: #ff5722;
+    border-radius: 5px;
+}
+
+
+.company-section{
+    padding-top: 20px;
+
+}
+
+/* Content Box */
+.container {
+    width: 85%;
+    max-width: 1100px;
+    margin: 50px auto 50px auto;
+    background: #e72700db;
+    padding: 30px;
+    box-shadow: 0 5px 20px rgba(255, 69, 0, 0.5);
+    border-radius: 15px;
+}
+
+/* Section Titles */
+h2 {
+    color: #4b1400;
+    text-transform: uppercase;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+/* AMD Cards */
+.card {
+    background: #222;
+    padding: 20px;
+    margin: 10px 0;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    box-shadow: 3px 3px 8px rgba(255, 69, 0, 0.5);
+    border-left: 5px solid #ff4500;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 4px 4px 12px rgba(255, 69, 0, 0.8);
+}
+
+/* Benchmark Table */
+.benchmark-section table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: #1a1a1a;
+    color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.benchmark-section th, .benchmark-section td {
+    border: 1px solid #ff4500;
+    padding: 12px;
+    text-align: center;
+}
+
+.benchmark-section th {
+    background: #ff4500;
+    color: white;
+}
+
+.benchmark-section tr:nth-child(even) {
+    background: #222;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: linear-gradient(135deg, #991f00, #ff4500);
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    border-top: 3px solid #991f00;
+}

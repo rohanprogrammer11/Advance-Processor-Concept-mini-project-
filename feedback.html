@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback</title>
+    <link rel="stylesheet" href="feedback.css">
+</head>
+<body>
+    <header>
+        <div class="containera">
+            <h1>Feedback</h1>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="home_page.html">Home</a></li>
+            <li><a href="cpu.html">CPU</a></li>
+            <li><a href="memory.html">Memory</a></li>
+            <li><a href="team.html">Team</a></li>
+            <li><a href="update.html">Future Updates</a></li>
+        </ul>
+    </nav>
+
+
+    <section class="contact-section">
+        <div class="container">
+            <h2>Get in Touch</h2>
+            <p>We'd love to hear from you! Reach out to us through the form below.</p>
+            
+            <form action="send_mail.php" method="post">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+            
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+            
+                <button type="submit">Send Message</button>
+                <div id="message-box">
+                    <script>
+                        const urlParams = new URLSearchParams(window.location.search);
+                        const status = urlParams.get('status');
+                
+                        if (status === 'success') {
+                            document.write('<p style="color: green;">Message sent successfully!</p>');
+                        } else if (status === 'error') {
+                            document.write('<p style="color: red;">Failed to send message. Please try again.</p>');
+                        }
+                    </script>
+                </div>
+                
+            </form>
+            
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Contact Insights. All rights reserved.</p>
+    </footer>
+</body>
+</html>
